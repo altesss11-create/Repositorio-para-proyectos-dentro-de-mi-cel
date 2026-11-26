@@ -1,7 +1,12 @@
 # Plan de estudio
 
-> **Supuestos (por confirmar):** unos 60 minutos diarios, recursos gratis como base, inglés americano por defecto
-> (el ICPNA enseña inglés de EE. UU.) y nivel actual estimado entre B1 y B2.
+> **Decisiones confirmadas (26-11-2026):**
+> - **Tiempo:** 60 minutos diarios como **mínimo**.
+> - **Prioridad:** **speaking** primero. La certificación queda para más adelante.
+> - **Presupuesto:** **solo recursos gratis**.
+> - **Acento:** **americano**.
+>
+> **Por confirmar:** nivel actual (estimado entre B1 y B2), con el diagnóstico.
 
 ## Hoja de ruta por fases
 
@@ -16,21 +21,34 @@
 \*Con unos 60 minutos al día. Llegar a C2 es realista en **1,5 a 2,5 años** de práctica constante.
 Con más horas, el plazo se acorta.
 
-## Rutina diaria (60 min)
+## Rutina diaria (60 min mínimo, con foco en speaking)
 
-| Bloque | Min | Rama de Nation |
-|---|---|---|
-| Anki: repaso de vocabulario | 10 | Foco en el idioma |
-| Shadowing | 10 | Fluidez |
-| Clase en este chat **o** 4/3/2 grabado | 25 | Output y foco en el idioma |
-| Lectura o escucha por gusto | 15 | Input |
+Unos **40 de los 60 minutos** son de hablar en voz alta.
+
+| Bloque | Min | Qué haces | Rama de Nation |
+|---|---|---|---|
+| 1. Shadowing | 10 | Repetir un audio americano corto con su transcripción | Fluidez |
+| 2. Clase en este chat | 25 | Lección, hablar por dictado de voz, corrección | Output y foco en el idioma |
+| 3. 4/3/2 grabado | 5 | El tema de la clase, contado en 3 rondas | Fluidez |
+| 4. Anki | 10 | Repasar las frases de las clases **en voz alta** | Foco en el idioma |
+| 5. Escuchar con propósito | 10 | Un podcast o video. Anota 2 o 3 frases para "robar" y usarlas al hablar. | Input |
+
+**Hábito extra (0 min):** durante el día, narra en tu cabeza o en voz baja lo que haces, en inglés (*self-talk*).
+Cuando no sepas cómo decir algo, apúntalo y me lo preguntas en la próxima clase.
 
 ## Rutina semanal
 
 - **Lunes a viernes:** rutina diaria.
-- **Uno o dos días:** un texto escrito para corregir (empezando en 150 palabras y subiendo a 400).
-- **Fin de semana:** conversación real, con tutor, intercambio o modo de voz, más un repaso de la bitácora.
+- **Miércoles:** un texto corto escrito, de 150 palabras, para corregir. El writing va en segundo plano hasta la fase 3.
+- **Sábado:** 15–20 minutos de conversación real (ver opciones gratis abajo) y repaso de la bitácora.
+- **Domingo:** descanso o solo input por gusto.
 - **Cada 2 o 3 meses:** volver a hacer el diagnóstico para medir el avance.
+
+## Conversación real, gratis
+
+1. **Modo de voz de la app Claude**, en un chat normal: ideal para conversar sin vergüenza.
+2. **Tandem o HelloTalk**, en versión gratuita: intercambio con nativos; tú les ayudas con español.
+3. **Situaciones reales:** turistas en Lima, foros, clubes de conversación gratis en universidades o bibliotecas.
 
 ## Formato de una clase conmigo
 

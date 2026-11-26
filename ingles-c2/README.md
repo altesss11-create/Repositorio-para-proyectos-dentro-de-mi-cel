@@ -12,6 +12,13 @@ con prioridad en **speaking** y **writing**.
 - **Writing**: sin práctica.
 - Nivel exacto: **por medir** (ver [`04-diagnostico.md`](04-diagnostico.md)).
 
+## Decisiones
+
+- 60 minutos diarios como mínimo.
+- Primero **speaking**; la certificación, después.
+- Solo recursos **gratis**.
+- Acento **americano**.
+
 ## Contenido
 
 | Archivo | Qué tiene |

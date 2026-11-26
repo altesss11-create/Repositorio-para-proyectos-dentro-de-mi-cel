@@ -2,6 +2,17 @@
 
 Leyenda: 🆓 gratis · 💲 de pago · ✅ verificado en noviembre 2026 · ☑️ recurso conocido, verificar precio y disponibilidad antes de usarlo
 
+> **Decisión:** solo usamos recursos 🆓 y **acento americano**. Los de pago 💲 quedan como referencia.
+
+## Pronunciación americana (prioridad)
+
+| Recurso | Para qué | |
+|---|---|---|
+| Rachel's English (YouTube) | Pronunciación americana detallada: sonidos, *linking* (unir palabras al hablar) y reducciones como *gonna* o *wanna* | 🆓 ☑️ |
+| [YouGlish](https://youglish.com/), filtro *US* | Escuchar una palabra o frase dicha por cientos de nativos americanos | 🆓 ☑️ |
+| Diccionario Oxford Learner's, botón de audio *NAmE* | Pronunciación americana de cada palabra | 🆓 ☑️ |
+| Charlas TED de ponentes de EE. UU. | Shadowing con transcripción | 🆓 ☑️ |
+
 ## Medir el nivel
 
 | Recurso | Para qué | |
@@ -47,7 +58,8 @@ humor, ironía y lo que se dice sin decirlo explícitamente.
 
 | Recurso | Para qué | |
 |---|---|---|
-| **Anki** (Android gratis, iOS de pago) | Repetición espaciada | 🆓/💲 ☑️ |
+| **Anki**: AnkiDroid en Android, y AnkiWeb en el navegador si usas iPhone | Repetición espaciada | 🆓 ☑️ |
+| BBC Learning English, sección de gramática | Sustituto gratis de los libros de gramática | 🆓 ☑️ |
 | [Oxford Learner's Dictionaries](https://www.oxfordlearnersdictionaries.com/) | Diccionario para estudiantes, con audio británico y americano | 🆓 ☑️ |
 | *English Vocabulary in Use: Advanced* (Cambridge) | Vocabulario de nivel C1–C2 | 💲 ☑️ |
 | *English Collocations in Use: Advanced* (Cambridge) | Combinaciones naturales de palabras | 💲 ☑️ |
